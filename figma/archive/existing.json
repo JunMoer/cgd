@@ -1,0 +1,5032 @@
+{
+ "id": "18:2",
+ "name": "Desktop - 1440px (Neo-Brutalist 完整长页面)",
+ "type": "FRAME",
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": "#ffffff"
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": 0,
+  "y": 0,
+  "width": 1440,
+  "height": 3708
+ },
+ "children": [
+  {
+   "id": "18:3",
+   "name": "Marquee Bar",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#000000"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 0,
+    "width": 1280,
+    "height": 38
+   },
+   "children": [
+    {
+     "id": "18:4",
+     "name": "■ GUODONG CHENG ■ INDIE GAME DEV ■ WEB & WECHAT MINI-GAMES ■ 60 FPS WEBGL ARCHITECTURE ■ ZERO GRADIENTS ■ HARD SHADOWS ONLY",
+     "type": "TEXT",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 104,
+      "y": 10,
+      "width": 906,
+      "height": 18
+     },
+     "characters": "■ GUODONG CHENG ■ INDIE GAME DEV ■ WEB & WECHAT MINI-GAMES ■ 60 FPS WEBGL ARCHITECTURE ■ ZERO GRADIENTS ■ HARD SHADOWS ONLY",
+     "style": {
+      "fontFamily": "Inter",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 12,
+      "textAlignHorizontal": "LEFT",
+      "letterSpacing": 0,
+      "lineHeightPx": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "18:5",
+   "name": "Navbar",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#000000"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 118,
+    "width": 1280,
+    "height": 96
+   },
+   "children": [
+    {
+     "id": "18:6",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 150.5,
+      "width": 243,
+      "height": 28
+     },
+     "children": [
+      {
+       "id": "18:7",
+       "name": "Rectangle",
+       "type": "RECTANGLE",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ccff00"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 150.5,
+        "width": 28,
+        "height": 28
+       }
+      },
+      {
+       "id": "18:8",
+       "name": "CHENG GUODONG.",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 120,
+        "y": 153,
+        "width": 203,
+        "height": 23
+       },
+       "characters": "CHENG GUODONG.",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 22,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.44,
+        "lineHeightPx": 23.099998474121094
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:9",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 518,
+      "y": 152.5,
+      "width": 452,
+      "height": 24
+     },
+     "children": [
+      {
+       "id": "32:15",
+       "name": "NavLink/01//GAMES",
+       "type": "INSTANCE",
+       "absoluteBoundingBox": {
+        "x": 518,
+        "y": 152.5,
+        "width": 87,
+        "height": 24
+       },
+       "children": [
+        {
+         "id": "I32:15;31:30",
+         "name": "01//GAMES",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 522,
+          "y": 156.5,
+          "width": 79,
+          "height": 16
+         },
+         "characters": "01//GAMES",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 13,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.65,
+          "lineHeightPx": 15.732954025268555
+         }
+        }
+       ]
+      },
+      {
+       "id": "32:17",
+       "name": "NavLink/02//STACK",
+       "type": "INSTANCE",
+       "absoluteBoundingBox": {
+        "x": 637,
+        "y": 152.5,
+        "width": 85,
+        "height": 24
+       },
+       "children": [
+        {
+         "id": "I32:17;31:35",
+         "name": "02//STACK",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 641,
+          "y": 156.5,
+          "width": 77,
+          "height": 16
+         },
+         "characters": "02//STACK",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 13,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.65,
+          "lineHeightPx": 15.732954025268555
+         }
+        }
+       ]
+      },
+      {
+       "id": "32:19",
+       "name": "NavLink/03//DEVLOG",
+       "type": "INSTANCE",
+       "absoluteBoundingBox": {
+        "x": 754,
+        "y": 152.5,
+        "width": 96,
+        "height": 24
+       },
+       "children": [
+        {
+         "id": "I32:19;31:40",
+         "name": "03//DEVLOG",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 758,
+          "y": 156.5,
+          "width": 88,
+          "height": 16
+         },
+         "characters": "03//DEVLOG",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 13,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.65,
+          "lineHeightPx": 15.732954025268555
+         }
+        }
+       ]
+      },
+      {
+       "id": "32:21",
+       "name": "NavLink/04//ABOUT",
+       "type": "INSTANCE",
+       "absoluteBoundingBox": {
+        "x": 882,
+        "y": 152.5,
+        "width": 88,
+        "height": 24
+       },
+       "children": [
+        {
+         "id": "I32:21;31:45",
+         "name": "04//ABOUT",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 886,
+          "y": 156.5,
+          "width": 80,
+          "height": 16
+         },
+         "characters": "04//ABOUT",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 13,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.65,
+          "lineHeightPx": 15.732954025268555
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "25:179",
+     "name": "Button (Primary)",
+     "type": "INSTANCE",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 1165,
+      "y": 142,
+      "width": 195,
+      "height": 45
+     },
+     "children": [
+      {
+       "id": "I25:179;31:9",
+       "name": "GET STARTED [→]",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1191,
+        "y": 156,
+        "width": 143,
+        "height": 17
+       },
+       "characters": "COLLABORATE [→]",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0.7000000000000001,
+        "lineHeightPx": 16.94318199157715
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:16",
+   "name": "Hero Section",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 294,
+    "width": 1280,
+    "height": 316
+   },
+   "children": [
+    {
+     "id": "18:17",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 294,
+      "width": 274,
+      "height": 41
+     },
+     "children": [
+      {
+       "id": "33:29",
+       "name": "StatusBadge",
+       "type": "INSTANCE",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 90,
+        "y": 300,
+        "width": 254,
+        "height": 29
+       },
+       "children": [
+        {
+         "id": "I33:29;33:22",
+         "name": "Ellipse",
+         "type": "ELLIPSE",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#00cc00"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 104,
+          "y": 308,
+          "width": 8,
+          "height": 8
+         }
+        },
+        {
+         "id": "I33:29;33:23",
+         "name": "STATUS: ACTIVE GAME DEVELOPER",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 120,
+          "y": 308,
+          "width": 210,
+          "height": 13
+         },
+         "characters": "STATUS: ACTIVE GAME DEVELOPER",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 11,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.55,
+          "lineHeightPx": 13.3125
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "18:19",
+     "name": "PUSHING MICRO-GAMES BEYOND LIMITS. SOLID BLOCKS. NO SQUASH.",
+     "type": "TEXT",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 359,
+      "width": 1280,
+      "height": 118
+     },
+     "characters": "PUSHING MICRO-GAMES BEYOND LIMITS. SOLID BLOCKS. NO SQUASH.",
+     "style": {
+      "fontFamily": "Inter",
+      "fontStyle": "Black",
+      "fontWeight": 900,
+      "fontSize": 56,
+      "textAlignHorizontal": "LEFT",
+      "letterSpacing": -1.12,
+      "lineHeightPx": 58.79999542236328
+     }
+    },
+    {
+     "id": "18:20",
+     "name": "独立游戏开发者。专精于 Web / 微信小游戏 / HTML5 高性能架构与玩法设计。坚信纯黑粗边、硬核阴影与极致玩法心流，追求秒级秒开与同屏千人高燃性能。",
+     "type": "TEXT",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 501,
+      "width": 1280,
+      "height": 24
+     },
+     "characters": "独立游戏开发者。专精于 Web / 微信小游戏 / HTML5 高性能架构与玩法设计。坚信纯黑粗边、硬核阴影与极致玩法心流，追求秒级秒开与同屏千人高燃性能。",
+     "style": {
+      "fontFamily": "Inter",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "textAlignHorizontal": "LEFT",
+      "letterSpacing": 0,
+      "lineHeightPx": 24
+     }
+    },
+    {
+     "id": "25:174",
+     "name": "Hero CTA Actions",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 549,
+      "width": 393,
+      "height": 61
+     },
+     "children": [
+      {
+       "id": "25:175",
+       "name": "Button (Primary)",
+       "type": "INSTANCE",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 557,
+        "width": 211,
+        "height": 53
+       },
+       "children": [
+        {
+         "id": "I25:175;31:9",
+         "name": "GET STARTED [→]",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 114,
+          "y": 575,
+          "width": 143,
+          "height": 17
+         },
+         "characters": "COLLABORATE [→]",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.7000000000000001,
+          "lineHeightPx": 16.94318199157715
+         }
+        }
+       ]
+      },
+      {
+       "id": "25:177",
+       "name": "Button (Secondary)",
+       "type": "INSTANCE",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 307,
+        "y": 557,
+        "width": 166,
+        "height": 53
+       },
+       "children": [
+        {
+         "id": "I25:177;31:16",
+         "name": "LEARN MORE",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 341,
+          "y": 575,
+          "width": 98,
+          "height": 17
+         },
+         "characters": "LEARN MORE",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0.7000000000000001,
+          "lineHeightPx": 16.94318199157715
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:21",
+   "name": "Frame",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 690,
+    "width": 1280,
+    "height": 110
+   },
+   "children": [
+    {
+     "id": "18:22",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ccff00"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 690,
+      "width": 302,
+      "height": 110
+     },
+     "children": [
+      {
+       "id": "18:23",
+       "name": "1.5M+",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 107,
+        "y": 713,
+        "width": 108,
+        "height": 38
+       },
+       "characters": "1.5M+",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 36,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.72,
+        "lineHeightPx": 37.79999923706055
+       }
+      },
+      {
+       "id": "18:24",
+       "name": "TOTAL PLAYS",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 107,
+        "y": 759,
+        "width": 82,
+        "height": 18
+       },
+       "characters": "TOTAL PLAYS",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 18
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:25",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 406,
+      "y": 690,
+      "width": 302,
+      "height": 110
+     },
+     "children": [
+      {
+       "id": "18:26",
+       "name": "<5MB",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 433,
+        "y": 713,
+        "width": 105,
+        "height": 38
+       },
+       "characters": "<5MB",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 36,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.72,
+        "lineHeightPx": 37.79999923706055
+       }
+      },
+      {
+       "id": "18:27",
+       "name": "INSTANT LOAD SIZE",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 433,
+        "y": 759,
+        "width": 119,
+        "height": 18
+       },
+       "characters": "INSTANT LOAD SIZE",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 18
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:28",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#00d9ff"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 732,
+      "y": 690,
+      "width": 302,
+      "height": 110
+     },
+     "children": [
+      {
+       "id": "18:29",
+       "name": "60 FPS",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 759,
+        "y": 713,
+        "width": 124,
+        "height": 38
+       },
+       "characters": "60 FPS",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 36,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.72,
+        "lineHeightPx": 37.79999923706055
+       }
+      },
+      {
+       "id": "18:30",
+       "name": "1000+ SPRITES WEBGL",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 759,
+        "y": 759,
+        "width": 139,
+        "height": 18
+       },
+       "characters": "1000+ SPRITES WEBGL",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 18
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:31",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ff006e"
+      }
+     ],
+     "strokes": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#000000"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 1058,
+      "y": 690,
+      "width": 302,
+      "height": 110
+     },
+     "children": [
+      {
+       "id": "18:32",
+       "name": "04",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1085,
+        "y": 713,
+        "width": 51,
+        "height": 38
+       },
+       "characters": "04",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 36,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.72,
+        "lineHeightPx": 37.79999923706055
+       }
+      },
+      {
+       "id": "18:33",
+       "name": "SHIPPED INDIE TITLES",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1085,
+        "y": 759,
+        "width": 131,
+        "height": 18
+       },
+       "characters": "SHIPPED INDIE TITLES",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 18
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:34",
+   "name": "01 // Featured Games Section",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 880,
+    "width": 1280,
+    "height": 878
+   },
+   "children": [
+    {
+     "id": "18:35",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 880,
+      "width": 1280,
+      "height": 34
+     },
+     "children": [
+      {
+       "id": "18:36",
+       "name": "01 // FEATURED_GAMES",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 880,
+        "width": 372,
+        "height": 34
+       },
+       "characters": "01 // FEATURED_GAMES",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 32,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.64,
+        "lineHeightPx": 33.599998474121094
+       }
+      },
+      {
+       "id": "18:37",
+       "name": "[4 TITLES LOADED IN PRODUCTION]",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1111,
+        "y": 886.5,
+        "width": 249,
+        "height": 21
+       },
+       "characters": "[4 TITLES LOADED IN PRODUCTION]",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 21
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:38",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 946,
+      "width": 1280,
+      "height": 812
+     },
+     "children": [
+      {
+       "id": "18:39",
+       "name": "Frame",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 946,
+        "width": 1280,
+        "height": 390
+       },
+       "children": [
+        {
+         "id": "18:40",
+         "name": "幻境余烬 (EMBER REALM)",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 80,
+          "y": 946,
+          "width": 624,
+          "height": 390
+         },
+         "children": [
+          {
+           "id": "18:41",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#f4f4f4"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 973,
+            "width": 570,
+            "height": 160
+           },
+           "children": [
+            {
+             "id": "18:42",
+             "name": "Frame",
+             "type": "FRAME",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ccff00"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 273,
+              "y": 1039.5,
+              "width": 238,
+              "height": 27
+             },
+             "children": [
+              {
+               "id": "18:43",
+               "name": "ACTION ROGUELIKE • WECHAT",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#000000"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 283,
+                "y": 1045.5,
+                "width": 218,
+                "height": 15
+               },
+               "characters": "ACTION ROGUELIKE • WECHAT",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 12,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 1.44,
+                "lineHeightPx": 14.522727012634277
+               }
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "18:44",
+           "name": "幻境余烬 (EMBER REALM)",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1149,
+            "width": 265,
+            "height": 23
+           },
+           "characters": "幻境余烬 (EMBER REALM)",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 22,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.44,
+            "lineHeightPx": 23.099998474121094
+           }
+          },
+          {
+           "id": "18:45",
+           "name": "极致压榨微端性能的俯视角割草 Roguelike。自研 1000+ 实体对象池与 WebGL 渲染管线，达成秒级无缝秒开与稳定 60 FPS。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1188,
+            "width": 570,
+            "height": 42
+           },
+           "characters": "极致压榨微端性能的俯视角割草 Roguelike。自研 1000+ 实体对象池与 WebGL 渲染管线，达成秒级无缝秒开与稳定 60 FPS。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 14,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 21
+           }
+          },
+          {
+           "id": "18:46",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1246,
+            "width": 570,
+            "height": 63
+           },
+           "children": [
+            {
+             "id": "18:47",
+             "name": ">> 累计播放 1,200,000+ 次 • 日活突破 80,000",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 107,
+              "y": 1273.5,
+              "width": 260,
+              "height": 18
+             },
+             "characters": ">> 累计播放 1,200,000+ 次 • 日活突破 80,000",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 0,
+              "lineHeightPx": 18
+             }
+            },
+            {
+             "id": "32:7",
+             "name": "Button/Accent",
+             "type": "INSTANCE",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 497,
+              "y": 1256,
+              "width": 180,
+              "height": 53
+             },
+             "children": [
+              {
+               "id": "I32:7;31:23",
+               "name": "PLAY NOW [→]",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#ffffff"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 531,
+                "y": 1274,
+                "width": 112,
+                "height": 17
+               },
+               "characters": "PLAY NOW [→]",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 14,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 0.7000000000000001,
+                "lineHeightPx": 16.94318199157715
+               }
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "18:50",
+         "name": "时隙之门 (TIME GAP)",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 736,
+          "y": 946,
+          "width": 624,
+          "height": 390
+         },
+         "children": [
+          {
+           "id": "18:51",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#f4f4f4"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 973,
+            "width": 570,
+            "height": 160
+           },
+           "children": [
+            {
+             "id": "18:52",
+             "name": "Frame",
+             "type": "FRAME",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#00d9ff"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 935,
+              "y": 1039.5,
+              "width": 226,
+              "height": 27
+             },
+             "children": [
+              {
+               "id": "18:53",
+               "name": "NARRATIVE PUZZLE • HTML5",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#000000"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 945,
+                "y": 1045.5,
+                "width": 206,
+                "height": 15
+               },
+               "characters": "NARRATIVE PUZZLE • HTML5",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 12,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 1.44,
+                "lineHeightPx": 14.522727012634277
+               }
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "18:54",
+           "name": "时隙之门 (TIME GAP)",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1149,
+            "width": 215,
+            "height": 23
+           },
+           "characters": "时隙之门 (TIME GAP)",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 22,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.44,
+            "lineHeightPx": 23.099998474121094
+           }
+          },
+          {
+           "id": "18:55",
+           "name": "基于时间回溯机制的单点叙事解谜游戏。采用精简矢量风与沉浸式动态音效反馈，获 TapTap Indie 推荐及 GGJ 最佳叙事提名。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1188,
+            "width": 570,
+            "height": 42
+           },
+           "characters": "基于时间回溯机制的单点叙事解谜游戏。采用精简矢量风与沉浸式动态音效反馈，获 TapTap Indie 推荐及 GGJ 最佳叙事提名。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 14,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 21
+           }
+          },
+          {
+           "id": "18:56",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1246,
+            "width": 570,
+            "height": 63
+           },
+           "children": [
+            {
+             "id": "18:57",
+             "name": ">> Steam / Web 跨端移植 • TapTap 评分 9.2",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 763,
+              "y": 1273.5,
+              "width": 247,
+              "height": 18
+             },
+             "characters": ">> Steam / Web 跨端移植 • TapTap 评分 9.2",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 0,
+              "lineHeightPx": 18
+             }
+            },
+            {
+             "id": "32:9",
+             "name": "Button/Accent",
+             "type": "INSTANCE",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 1153,
+              "y": 1256,
+              "width": 180,
+              "height": 53
+             },
+             "children": [
+              {
+               "id": "I32:9;31:23",
+               "name": "PLAY NOW [→]",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#ffffff"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 1187,
+                "y": 1274,
+                "width": 112,
+                "height": 17
+               },
+               "characters": "PLAY NOW [→]",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 14,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 0.7000000000000001,
+                "lineHeightPx": 16.94318199157715
+               }
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "18:60",
+       "name": "Frame",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 1368,
+        "width": 1280,
+        "height": 390
+       },
+       "children": [
+        {
+         "id": "18:61",
+         "name": "无序酒馆 (WHISPERING TAVERN)",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 80,
+          "y": 1368,
+          "width": 624,
+          "height": 390
+         },
+         "children": [
+          {
+           "id": "18:62",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#f4f4f4"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1395,
+            "width": 570,
+            "height": 160
+           },
+           "children": [
+            {
+             "id": "18:63",
+             "name": "Frame",
+             "type": "FRAME",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff006e"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 275,
+              "y": 1461.5,
+              "width": 234,
+              "height": 27
+             },
+             "children": [
+              {
+               "id": "18:64",
+               "name": "AI DRIVEN NPC • EXPERIMENT",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#ffffff"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 285,
+                "y": 1467.5,
+                "width": 214,
+                "height": 15
+               },
+               "characters": "AI DRIVEN NPC • EXPERIMENT",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 12,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 1.44,
+                "lineHeightPx": 14.522727012634277
+               }
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "18:65",
+           "name": "无序酒馆 (WHISPERING TAVERN)",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1571,
+            "width": 340,
+            "height": 23
+           },
+           "characters": "无序酒馆 (WHISPERING TAVERN)",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 22,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.44,
+            "lineHeightPx": 23.099998474121094
+           }
+          },
+          {
+           "id": "18:66",
+           "name": "大语言模型赋能的微型沉浸式社交推理游戏。每位酒馆 NPC 具备独立记忆状态机与情感偏好，带来完全不重样的非线性互动体验。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1610,
+            "width": 570,
+            "height": 42
+           },
+           "characters": "大语言模型赋能的微型沉浸式社交推理游戏。每位酒馆 NPC 具备独立记忆状态机与情感偏好，带来完全不重样的非线性互动体验。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 14,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 21
+           }
+          },
+          {
+           "id": "18:67",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 107,
+            "y": 1668,
+            "width": 570,
+            "height": 63
+           },
+           "children": [
+            {
+             "id": "18:68",
+             "name": ">> GitHub 1.5k Stars • 前端轻量化推理架构",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 107,
+              "y": 1695.5,
+              "width": 241,
+              "height": 18
+             },
+             "characters": ">> GitHub 1.5k Stars • 前端轻量化推理架构",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 0,
+              "lineHeightPx": 18
+             }
+            },
+            {
+             "id": "32:11",
+             "name": "Button/Accent",
+             "type": "INSTANCE",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 497,
+              "y": 1678,
+              "width": 180,
+              "height": 53
+             },
+             "children": [
+              {
+               "id": "I32:11;31:23",
+               "name": "PLAY NOW [→]",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#ffffff"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 531,
+                "y": 1696,
+                "width": 112,
+                "height": 17
+               },
+               "characters": "PLAY NOW [→]",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 14,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 0.7000000000000001,
+                "lineHeightPx": 16.94318199157715
+               }
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "18:71",
+         "name": "连锁工厂 (CHAIN REACTIONS)",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 736,
+          "y": 1368,
+          "width": 624,
+          "height": 390
+         },
+         "children": [
+          {
+           "id": "18:72",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#f4f4f4"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1395,
+            "width": 570,
+            "height": 160
+           },
+           "children": [
+            {
+             "id": "18:73",
+             "name": "Frame",
+             "type": "FRAME",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff9500"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 931,
+              "y": 1461.5,
+              "width": 234,
+              "height": 27
+             },
+             "children": [
+              {
+               "id": "18:74",
+               "name": "PHYSICS SANDBOX • WECHAT",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#000000"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 941,
+                "y": 1467.5,
+                "width": 214,
+                "height": 15
+               },
+               "characters": "PHYSICS SANDBOX • WECHAT",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 12,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 1.44,
+                "lineHeightPx": 14.522727012634277
+               }
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "18:75",
+           "name": "连锁工厂 (CHAIN REACTIONS)",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1571,
+            "width": 312,
+            "height": 23
+           },
+           "characters": "连锁工厂 (CHAIN REACTIONS)",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 22,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.44,
+            "lineHeightPx": 23.099998474121094
+           }
+          },
+          {
+           "id": "18:76",
+           "name": "易上手的极简几何物理沙盒小游戏。支持自定义关卡 UGC 分享码与云端异步联机排行榜，自发形成高黏性玩家社群。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1610,
+            "width": 570,
+            "height": 42
+           },
+           "characters": "易上手的极简几何物理沙盒小游戏。支持自定义关卡 UGC 分享码与云端异步联机排行榜，自发形成高黏性玩家社群。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 14,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 21
+           }
+          },
+          {
+           "id": "18:77",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 763,
+            "y": 1668,
+            "width": 570,
+            "height": 63
+           },
+           "children": [
+            {
+             "id": "18:78",
+             "name": ">> 次留率 42% • 用户自创关卡超 50,000+",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 763,
+              "y": 1695.5,
+              "width": 234,
+              "height": 18
+             },
+             "characters": ">> 次留率 42% • 用户自创关卡超 50,000+",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 0,
+              "lineHeightPx": 18
+             }
+            },
+            {
+             "id": "32:13",
+             "name": "Button/Accent",
+             "type": "INSTANCE",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#ff3366"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 1153,
+              "y": 1678,
+              "width": 180,
+              "height": 53
+             },
+             "children": [
+              {
+               "id": "I32:13;31:23",
+               "name": "PLAY NOW [→]",
+               "type": "TEXT",
+               "fills": [
+                {
+                 "blendMode": "NORMAL",
+                 "type": "SOLID",
+                 "color": "#ffffff"
+                }
+               ],
+               "absoluteBoundingBox": {
+                "x": 1187,
+                "y": 1696,
+                "width": 112,
+                "height": 17
+               },
+               "characters": "PLAY NOW [→]",
+               "style": {
+                "fontFamily": "Inter",
+                "fontStyle": "Bold",
+                "fontWeight": 700,
+                "fontSize": 14,
+                "textAlignHorizontal": "LEFT",
+                "letterSpacing": 0.7000000000000001,
+                "lineHeightPx": 16.94318199157715
+               }
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:81",
+   "name": "02 // Tech Stack Section",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 1838,
+    "width": 1280,
+    "height": 414
+   },
+   "children": [
+    {
+     "id": "18:82",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 1838,
+      "width": 1280,
+      "height": 34
+     },
+     "children": [
+      {
+       "id": "18:83",
+       "name": "02 // TECH_STACK_MATRIX",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 1838,
+        "width": 434,
+        "height": 34
+       },
+       "characters": "02 // TECH_STACK_MATRIX",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 32,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.64,
+        "lineHeightPx": 33.599998474121094
+       }
+      },
+      {
+       "id": "18:84",
+       "name": "[WEBGL / ENGINES / RUNTIMES]",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1138,
+        "y": 1844.5,
+        "width": 222,
+        "height": 21
+       },
+       "characters": "[WEBGL / ENGINES / RUNTIMES]",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 21
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:85",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 1904,
+      "width": 1280,
+      "height": 348
+     },
+     "children": [
+      {
+       "id": "18:86",
+       "name": "ENGINE & RUNTIME",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 1904,
+        "width": 410.6666564941406,
+        "height": 348
+       },
+       "children": [
+        {
+         "id": "18:87",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ccff00"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 107,
+          "y": 1931,
+          "width": 156,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:88",
+           "name": "ENGINE & RUNTIME",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 117,
+            "y": 1937,
+            "width": 136,
+            "height": 15
+           },
+           "characters": "ENGINE & RUNTIME",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 1.44,
+            "lineHeightPx": 14.522727012634277
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:89",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 107,
+          "y": 1974,
+          "width": 356.6666564941406,
+          "height": 85
+         },
+         "children": [
+          {
+           "id": "18:90",
+           "name": "PixiJS v8",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 1988,
+            "width": 71,
+            "height": 17
+           },
+           "characters": "PixiJS v8",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:91",
+           "name": "轻量 2D WebGL 渲染引擎，用于毫秒级秒开的高性能弹幕与粒子表现",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 2009,
+            "width": 324.6666564941406,
+            "height": 36
+           },
+           "characters": "轻量 2D WebGL 渲染引擎，用于毫秒级秒开的高性能弹幕与粒子表现",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:92",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 107,
+          "y": 2075,
+          "width": 356.6666564941406,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:93",
+           "name": "Cocos Creator",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 2089,
+            "width": 113,
+            "height": 17
+           },
+           "characters": "Cocos Creator",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:94",
+           "name": "微端与小游戏跨平台打包、场景管理与物理碰撞引擎主力",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 2110,
+            "width": 324.6666564941406,
+            "height": 18
+           },
+           "characters": "微端与小游戏跨平台打包、场景管理与物理碰撞引擎主力",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:95",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 107,
+          "y": 2158,
+          "width": 356.6666564941406,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:96",
+           "name": "WeChat Mini-Game SDK",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 2172,
+            "width": 188,
+            "height": 17
+           },
+           "characters": "WeChat Mini-Game SDK",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:97",
+           "name": "底层开放数据域、排行榜子域、分包加载与广告变现 API",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 123,
+            "y": 2193,
+            "width": 324.6666564941406,
+            "height": 18
+           },
+           "characters": "底层开放数据域、排行榜子域、分包加载与广告变现 API",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "18:98",
+       "name": "PHYSICS & ALGORITHM",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 514.6666259765625,
+        "y": 1904,
+        "width": 410.66668701171875,
+        "height": 348
+       },
+       "children": [
+        {
+         "id": "18:99",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#00d9ff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 541.6666259765625,
+          "y": 1931,
+          "width": 187,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:100",
+           "name": "PHYSICS & ALGORITHM",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 551.6666259765625,
+            "y": 1937,
+            "width": 167,
+            "height": 15
+           },
+           "characters": "PHYSICS & ALGORITHM",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 1.44,
+            "lineHeightPx": 14.522727012634277
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:101",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 541.6666259765625,
+          "y": 1974,
+          "width": 356.66668701171875,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:102",
+           "name": "Matter.js / Planck.js",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 1988,
+            "width": 153,
+            "height": 17
+           },
+           "characters": "Matter.js / Planck.js",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:103",
+           "name": "2D 刚体动力学与约束求解器，构建拟真机械与连锁重力机制",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 2009,
+            "width": 324.66668701171875,
+            "height": 18
+           },
+           "characters": "2D 刚体动力学与约束求解器，构建拟真机械与连锁重力机制",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:104",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 541.6666259765625,
+          "y": 2057,
+          "width": 356.66668701171875,
+          "height": 85
+         },
+         "children": [
+          {
+           "id": "18:105",
+           "name": "Custom ECS Pattern",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 2071,
+            "width": 157,
+            "height": 17
+           },
+           "characters": "Custom ECS Pattern",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:106",
+           "name": "自研轻量实体组件系统 (ECS)，支撑千人同屏对象池内存零 GC",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 2092,
+            "width": 324.66668701171875,
+            "height": 36
+           },
+           "characters": "自研轻量实体组件系统 (ECS)，支撑千人同屏对象池内存零 GC",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:107",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 541.6666259765625,
+          "y": 2158,
+          "width": 356.66668701171875,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:108",
+           "name": "A* & Flowfield Pathfinding",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 2172,
+            "width": 202,
+            "height": 17
+           },
+           "characters": "A* & Flowfield Pathfinding",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:109",
+           "name": "大规模怪物群体路径寻路网格与碰撞避免算法",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 557.6666259765625,
+            "y": 2193,
+            "width": 324.66668701171875,
+            "height": 18
+           },
+           "characters": "大规模怪物群体路径寻路网格与碰撞避免算法",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "18:110",
+       "name": "TOOLING & DEPLOY",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 949.3333740234375,
+        "y": 1904,
+        "width": 410.66668701171875,
+        "height": 348
+       },
+       "children": [
+        {
+         "id": "18:111",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ff006e"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 976.3333740234375,
+          "y": 1931,
+          "width": 158,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:112",
+           "name": "TOOLING & DEPLOY",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 986.3333740234375,
+            "y": 1937,
+            "width": 138,
+            "height": 15
+           },
+           "characters": "TOOLING & DEPLOY",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 1.44,
+            "lineHeightPx": 14.522727012634277
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:113",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 976.3333740234375,
+          "y": 1974,
+          "width": 356.66668701171875,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:114",
+           "name": "TypeScript 5.x",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 1988,
+            "width": 113,
+            "height": 17
+           },
+           "characters": "TypeScript 5.x",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:115",
+           "name": "全链路强类型契约保障，降低游戏逻辑状态分支 Bug",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 2009,
+            "width": 324.66668701171875,
+            "height": 18
+           },
+           "characters": "全链路强类型契约保障，降低游戏逻辑状态分支 Bug",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:116",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 976.3333740234375,
+          "y": 2057,
+          "width": 356.66668701171875,
+          "height": 67
+         },
+         "children": [
+          {
+           "id": "18:117",
+           "name": "Vite + Rollup Pipeline",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 2071,
+            "width": 164,
+            "height": 17
+           },
+           "characters": "Vite + Rollup Pipeline",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:118",
+           "name": "小游戏专用摇树优化与首包 AST 静态资产压缩管线",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 2092,
+            "width": 324.66668701171875,
+            "height": 18
+           },
+           "characters": "小游戏专用摇树优化与首包 AST 静态资产压缩管线",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:119",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#f4f4f4"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 976.3333740234375,
+          "y": 2140,
+          "width": 356.66668701171875,
+          "height": 85
+         },
+         "children": [
+          {
+           "id": "18:120",
+           "name": "WebAudio API + Howler.js",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 2154,
+            "width": 201,
+            "height": 17
+           },
+           "characters": "WebAudio API + Howler.js",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:121",
+           "name": "空间化音效混音器与轻量化动态配乐合成器",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 992.3333740234375,
+            "y": 2175,
+            "width": 324.66668701171875,
+            "height": 18
+           },
+           "characters": "空间化音效混音器与轻量化动态配乐合成器",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:122",
+   "name": "03 // Devlog Section",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 2332,
+    "width": 1280,
+    "height": 553
+   },
+   "children": [
+    {
+     "id": "18:123",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 2332,
+      "width": 1280,
+      "height": 34
+     },
+     "children": [
+      {
+       "id": "18:124",
+       "name": "03 // DEVLOG_POSTS",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 2332,
+        "width": 337,
+        "height": 34
+       },
+       "characters": "03 // DEVLOG_POSTS",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 32,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.64,
+        "lineHeightPx": 33.599998474121094
+       }
+      },
+      {
+       "id": "18:125",
+       "name": "[TECHNICAL DEEP DIVES & NOTES]",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1117,
+        "y": 2338.5,
+        "width": 243,
+        "height": 21
+       },
+       "characters": "[TECHNICAL DEEP DIVES & NOTES]",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 21
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:126",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 2398,
+      "width": 1280,
+      "height": 487
+     },
+     "children": [
+      {
+       "id": "18:127",
+       "name": "在 4MB 限制内实现千人同屏弹幕：微信小游戏 WebGL 极致压榨指南",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 2398,
+        "width": 1280,
+        "height": 149
+       },
+       "children": [
+        {
+         "id": "18:128",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2425,
+          "width": 205,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:129",
+           "name": "2026.11.15",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 111,
+            "y": 2428.5,
+            "width": 66,
+            "height": 20
+           },
+           "characters": "2026.11.15",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          },
+          {
+           "id": "18:130",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ccff00"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 189,
+            "y": 2425,
+            "width": 127,
+            "height": 27
+           },
+           "children": [
+            {
+             "id": "18:131",
+             "name": "PERFORMANCE",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 199,
+              "y": 2431,
+              "width": 107,
+              "height": 15
+             },
+             "characters": "PERFORMANCE",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 1.44,
+              "lineHeightPx": 14.522727012634277
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "18:132",
+         "name": "在 4MB 限制内实现千人同屏弹幕：微信小游戏 WebGL 极致压榨指南",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2464,
+          "width": 1218,
+          "height": 23
+         },
+         "characters": "在 4MB 限制内实现千人同屏弹幕：微信小游戏 WebGL 极致压榨指南",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Black",
+          "fontWeight": 900,
+          "fontSize": 22,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": -0.44,
+          "lineHeightPx": 23.099998474121094
+         }
+        },
+        {
+         "id": "18:133",
+         "name": "解析从常规 DOM/Canvas 架构迁移至定制 Batch Renderer 的全过程，通过 UV 动画合图与 Float32 顶点复用将 DrawCall 从 850+ 压减至 4 次。",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2499,
+          "width": 1218,
+          "height": 21
+         },
+         "characters": "解析从常规 DOM/Canvas 架构迁移至定制 Batch Renderer 的全过程，通过 UV 动画合图与 Float32 顶点复用将 DrawCall 从 850+ 压减至 4 次。",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Regular",
+          "fontWeight": 400,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 21
+         }
+        }
+       ]
+      },
+      {
+       "id": "18:134",
+       "name": "微型游戏中给 NPC 注入灵魂：端侧轻量 Prompt 状态机实战",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 2567,
+        "width": 1280,
+        "height": 149
+       },
+       "children": [
+        {
+         "id": "18:135",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2594,
+          "width": 206,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:136",
+           "name": "2026.10.28",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 111,
+            "y": 2597.5,
+            "width": 72,
+            "height": 20
+           },
+           "characters": "2026.10.28",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          },
+          {
+           "id": "18:137",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#00d9ff"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 195,
+            "y": 2594,
+            "width": 122,
+            "height": 27
+           },
+           "children": [
+            {
+             "id": "18:138",
+             "name": "AI WORKFLOW",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 205,
+              "y": 2600,
+              "width": 102,
+              "height": 15
+             },
+             "characters": "AI WORKFLOW",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 1.44,
+              "lineHeightPx": 14.522727012634277
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "18:139",
+         "name": "微型游戏中给 NPC 注入灵魂：端侧轻量 Prompt 状态机实战",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2633,
+          "width": 1218,
+          "height": 23
+         },
+         "characters": "微型游戏中给 NPC 注入灵魂：端侧轻量 Prompt 状态机实战",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Black",
+          "fontWeight": 900,
+          "fontSize": 22,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": -0.44,
+          "lineHeightPx": 23.099998474121094
+         }
+        },
+        {
+         "id": "18:140",
+         "name": "如何在不依赖沉重后端服务器的前提下，利用流式分词与本地 JSON 状态转移，让每个酒馆 NPC 记住玩家上一次的选择与道德倾向。",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2668,
+          "width": 1218,
+          "height": 21
+         },
+         "characters": "如何在不依赖沉重后端服务器的前提下，利用流式分词与本地 JSON 状态转移，让每个酒馆 NPC 记住玩家上一次的选择与道德倾向。",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Regular",
+          "fontWeight": 400,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 21
+         }
+        }
+       ]
+      },
+      {
+       "id": "18:141",
+       "name": "冷启动没有买量预算：自传播关卡 UGC 机制如何为《连锁工厂》带来 50 万新增",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 2736,
+        "width": 1280,
+        "height": 149
+       },
+       "children": [
+        {
+         "id": "18:142",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2763,
+          "width": 213,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:143",
+           "name": "2026.09.12",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 111,
+            "y": 2766.5,
+            "width": 72,
+            "height": 20
+           },
+           "characters": "2026.09.12",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          },
+          {
+           "id": "18:144",
+           "name": "Frame",
+           "type": "FRAME",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ff9500"
+            }
+           ],
+           "strokes": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 195,
+            "y": 2763,
+            "width": 129,
+            "height": 27
+           },
+           "children": [
+            {
+             "id": "18:145",
+             "name": "GROWTH & PLG",
+             "type": "TEXT",
+             "fills": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": "#000000"
+              }
+             ],
+             "absoluteBoundingBox": {
+              "x": 205,
+              "y": 2769,
+              "width": 109,
+              "height": 15
+             },
+             "characters": "GROWTH & PLG",
+             "style": {
+              "fontFamily": "Inter",
+              "fontStyle": "Bold",
+              "fontWeight": 700,
+              "fontSize": 12,
+              "textAlignHorizontal": "LEFT",
+              "letterSpacing": 1.44,
+              "lineHeightPx": 14.522727012634277
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "18:146",
+         "name": "冷启动没有买量预算：自传播关卡 UGC 机制如何为《连锁工厂》带来 50 万新增",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2802,
+          "width": 1218,
+          "height": 23
+         },
+         "characters": "冷启动没有买量预算：自传播关卡 UGC 机制如何为《连锁工厂》带来 50 万新增",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Black",
+          "fontWeight": 900,
+          "fontSize": 22,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": -0.44,
+          "lineHeightPx": 23.099998474121094
+         }
+        },
+        {
+         "id": "18:147",
+         "name": "复盘关卡生成短码设计、群分享卡片实时生成及异步幽灵对战回放机制，探讨微端游戏的自驱动社交增长裂变。",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 111,
+          "y": 2837,
+          "width": 1218,
+          "height": 21
+         },
+         "characters": "复盘关卡生成短码设计、群分享卡片实时生成及异步幽灵对战回放机制，探讨微端游戏的自驱动社交增长裂变。",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Regular",
+          "fontWeight": 400,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 21
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:148",
+   "name": "04 // About Section",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#ffffff"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 2965,
+    "width": 1280,
+    "height": 520
+   },
+   "children": [
+    {
+     "id": "18:149",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 2965,
+      "width": 1280,
+      "height": 34
+     },
+     "children": [
+      {
+       "id": "18:150",
+       "name": "04 // ABOUT_ME",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 2965,
+        "width": 258,
+        "height": 34
+       },
+       "characters": "04 // ABOUT_ME",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Black",
+        "fontWeight": 900,
+        "fontSize": 32,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": -0.64,
+        "lineHeightPx": 33.599998474121094
+       }
+      },
+      {
+       "id": "18:151",
+       "name": "[PROFILE & BACKGROUND]",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1174,
+        "y": 2971.5,
+        "width": 186,
+        "height": 21
+       },
+       "characters": "[PROFILE & BACKGROUND]",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 21
+       }
+      }
+     ]
+    },
+    {
+     "id": "18:152",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 3031,
+      "width": 1280,
+      "height": 454
+     },
+     "children": [
+      {
+       "id": "18:153",
+       "name": "Frame",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 3031,
+        "width": 624,
+        "height": 302
+       },
+       "children": [
+        {
+         "id": "18:154",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ccff00"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 115,
+          "y": 3066,
+          "width": 193,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:155",
+           "name": "BIO // GUODONG CHENG",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 125,
+            "y": 3072,
+            "width": 173,
+            "height": 15
+           },
+           "characters": "BIO // GUODONG CHENG",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 1.44,
+            "lineHeightPx": 14.522727012634277
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:156",
+         "name": "CODE AS BRICKS, GAMEPLAY AS SOUL.",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 115,
+          "y": 3113,
+          "width": 496,
+          "height": 27
+         },
+         "characters": "CODE AS BRICKS, GAMEPLAY AS SOUL.",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Black",
+          "fontWeight": 900,
+          "fontSize": 26,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": -0.52,
+          "lineHeightPx": 27.299999237060547
+         }
+        },
+        {
+         "id": "18:157",
+         "name": "从接触第一行游戏逻辑开始，我就着迷于代码与玩家心流产生共鸣的瞬间。坚持 Neo-Brutalism 的物理厚重感与真实触感，不依赖虚饰的过度动效。专注在微端平台探索 WebGL 算力边界，用最小的算力开销创造最大的情绪震撼。 目前全职投身于独立游戏创作，持续探索 AI 与程序化生成 (PCG) 在独立游戏玩法中的全新可能。",
+         "type": "TEXT",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 115,
+          "y": 3160,
+          "width": 554,
+          "height": 138
+         },
+         "characters": "从接触第一行游戏逻辑开始，我就着迷于代码与玩家心流产生共鸣的瞬间。坚持 Neo-Brutalism 的物理厚重感与真实触感，不依赖虚饰的过度动效。专注在微端平台探索 WebGL 算力边界，用最小的算力开销创造最大的情绪震撼。\n\n目前全职投身于独立游戏创作，持续探索 AI 与程序化生成 (PCG) 在独立游戏玩法中的全新可能。",
+         "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Regular",
+          "fontWeight": 400,
+          "fontSize": 15,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 22.5
+         }
+        }
+       ]
+      },
+      {
+       "id": "18:158",
+       "name": "Frame",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#f4f4f4"
+        }
+       ],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 736,
+        "y": 3031,
+        "width": 624,
+        "height": 454
+       },
+       "children": [
+        {
+         "id": "18:159",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#00d9ff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 771,
+          "y": 3066,
+          "width": 172,
+          "height": 27
+         },
+         "children": [
+          {
+           "id": "18:160",
+           "name": "CAREER MILESTONES",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 781,
+            "y": 3072,
+            "width": 152,
+            "height": 15
+           },
+           "characters": "CAREER MILESTONES",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 1.44,
+            "lineHeightPx": 14.522727012634277
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:161",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 771,
+          "y": 3113,
+          "width": 554,
+          "height": 99
+         },
+         "children": [
+          {
+           "id": "18:162",
+           "name": "2024 - PRESENT",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ff006e"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3129,
+            "width": 98,
+            "height": 18
+           },
+           "characters": "2024 - PRESENT",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          },
+          {
+           "id": "18:163",
+           "name": "独立游戏全职研发",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3153,
+            "width": 126,
+            "height": 17
+           },
+           "characters": "独立游戏全职研发",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:164",
+           "name": "专注 WebGL / 微信小游戏轻量化精品独立制作，累计玩家逾 150 万。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3176,
+            "width": 518,
+            "height": 20
+           },
+           "characters": "专注 WebGL / 微信小游戏轻量化精品独立制作，累计玩家逾 150 万。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:165",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 771,
+          "y": 3232,
+          "width": 554,
+          "height": 99
+         },
+         "children": [
+          {
+           "id": "18:166",
+           "name": "2022 - 2024",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ff006e"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3248,
+            "width": 74,
+            "height": 18
+           },
+           "characters": "2022 - 2024",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          },
+          {
+           "id": "18:167",
+           "name": "资深客户端游戏开发",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3272,
+            "width": 142,
+            "height": 17
+           },
+           "characters": "资深客户端游戏开发",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:168",
+           "name": "负责中轻度小游戏底层渲染管线研发与主玩法系统架构搭建。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3295,
+            "width": 518,
+            "height": 20
+           },
+           "characters": "负责中轻度小游戏底层渲染管线研发与主玩法系统架构搭建。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          }
+         ]
+        },
+        {
+         "id": "18:169",
+         "name": "Frame",
+         "type": "FRAME",
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#ffffff"
+          }
+         ],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": "#000000"
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": 771,
+          "y": 3351,
+          "width": 554,
+          "height": 99
+         },
+         "children": [
+          {
+           "id": "18:170",
+           "name": "2018 - 2022",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ff006e"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3367,
+            "width": 72,
+            "height": 18
+           },
+           "characters": "2018 - 2022",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 12,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 18
+           }
+          },
+          {
+           "id": "18:171",
+           "name": "数字媒体与技术研习",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3391,
+            "width": 142,
+            "height": 17
+           },
+           "characters": "数字媒体与技术研习",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Black",
+            "fontWeight": 900,
+            "fontSize": 16,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": -0.32,
+            "lineHeightPx": 16.799999237060547
+           }
+          },
+          {
+           "id": "18:172",
+           "name": "深入学习图形学算法、计算机科学与数字交互设计，多次斩获 GameJam 奖项。",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#000000"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 789,
+            "y": 3414,
+            "width": 518,
+            "height": 20
+           },
+           "characters": "深入学习图形学算法、计算机科学与数字交互设计，多次斩获 GameJam 奖项。",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontWeight": 400,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0,
+            "lineHeightPx": 19.5
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18:173",
+   "name": "Footer",
+   "type": "FRAME",
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#000000"
+    }
+   ],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": "#000000"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 80,
+    "y": 3565,
+    "width": 1280,
+    "height": 63
+   },
+   "children": [
+    {
+     "id": "18:174",
+     "name": "Frame",
+     "type": "FRAME",
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": "#ffffff"
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 80,
+      "y": 3608,
+      "width": 1280,
+      "height": 20
+     },
+     "children": [
+      {
+       "id": "18:175",
+       "name": "© 2026 GUODONG CHENG. BUILT WITH PHYSICAL BLOCKS & ZERO BLURS.",
+       "type": "TEXT",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#ffffff"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 80,
+        "y": 3608,
+        "width": 477,
+        "height": 20
+       },
+       "characters": "© 2026 GUODONG CHENG. BUILT WITH PHYSICAL BLOCKS & ZERO BLURS.",
+       "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 13,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 19.5
+       }
+      },
+      {
+       "id": "18:176",
+       "name": "Frame",
+       "type": "FRAME",
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": "#000000"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 1006,
+        "y": 3608,
+        "width": 354,
+        "height": 20
+       },
+       "children": [
+        {
+         "id": "32:23",
+         "name": "SocialLink/[TAPTAP]",
+         "type": "INSTANCE",
+         "absoluteBoundingBox": {
+          "x": 1006,
+          "y": 3608,
+          "width": 73,
+          "height": 20
+         },
+         "children": [
+          {
+           "id": "I32:23;31:50",
+           "name": "[TAPTAP]",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 1010,
+            "y": 3610,
+            "width": 65,
+            "height": 16
+           },
+           "characters": "[TAPTAP]",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0.39,
+            "lineHeightPx": 15.732954025268555
+           }
+          }
+         ]
+        },
+        {
+         "id": "32:25",
+         "name": "SocialLink/[WECHAT]",
+         "type": "INSTANCE",
+         "absoluteBoundingBox": {
+          "x": 1099,
+          "y": 3608,
+          "width": 80,
+          "height": 20
+         },
+         "children": [
+          {
+           "id": "I32:25;31:55",
+           "name": "[WECHAT]",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 1103,
+            "y": 3610,
+            "width": 72,
+            "height": 16
+           },
+           "characters": "[WECHAT]",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0.39,
+            "lineHeightPx": 15.732954025268555
+           }
+          }
+         ]
+        },
+        {
+         "id": "32:27",
+         "name": "SocialLink/[GITHUB]",
+         "type": "INSTANCE",
+         "absoluteBoundingBox": {
+          "x": 1199,
+          "y": 3608,
+          "width": 72,
+          "height": 20
+         },
+         "children": [
+          {
+           "id": "I32:27;31:60",
+           "name": "[GITHUB]",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 1203,
+            "y": 3610,
+            "width": 64,
+            "height": 16
+           },
+           "characters": "[GITHUB]",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0.39,
+            "lineHeightPx": 15.732954025268555
+           }
+          }
+         ]
+        },
+        {
+         "id": "32:29",
+         "name": "SocialLink/[BILIBILI]",
+         "type": "INSTANCE",
+         "absoluteBoundingBox": {
+          "x": 1291,
+          "y": 3608,
+          "width": 69,
+          "height": 20
+         },
+         "children": [
+          {
+           "id": "I32:29;31:65",
+           "name": "[BILIBILI]",
+           "type": "TEXT",
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": "#ffffff"
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": 1295,
+            "y": 3610,
+            "width": 61,
+            "height": 16
+           },
+           "characters": "[BILIBILI]",
+           "style": {
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontWeight": 700,
+            "fontSize": 13,
+            "textAlignHorizontal": "LEFT",
+            "letterSpacing": 0.39,
+            "lineHeightPx": 15.732954025268555
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

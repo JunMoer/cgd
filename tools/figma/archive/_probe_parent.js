@@ -1,0 +1,20 @@
+const WS = require('C:/Users/程国栋/AppData/Local/figma-talk-mcp/node_modules/ws');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  const ws = new WS('ws://127.0.0.1:3055');
+  await new Promise((r) => ws.on('open', r));
+  const waiters = new Map();
+  ws.on('message', (raw) => { let d; try { d = JSON.parse(raw.toString()); } catch { return; } const m = d.message; if (m && m.id && waiters.has(m.id)) { waiters.get(m.id)(m); waiters.delete(m.id); } });
+  ws.send(JSON.stringify({ type: 'join', channel: 'doubao-canvas' })); await sleep(300);
+  let seq = 0;
+  const call = (cmd, params, t = 20000) => new Promise((res) => { const id = 's' + (++seq); waiters.set(id, res); ws.send(JSON.stringify({ type: 'message', message: { id, command: cmd, params } })); setTimeout(() => { if (waiters.has(id)) { waiters.delete(id); res({ error: 'TIMEOUT' }); } }, t); });
+  const p = await call('create_frame', { x: 23000, y: 23000, width: 500, height: 500, name: 'tmp-parent' });
+  const c = await call('create_frame', { x: 23500, y: 23500, width: 100, height: 100, name: 'tmp-child' });
+  console.log('parent', JSON.stringify(p).slice(0, 200));
+  console.log('child', JSON.stringify(c).slice(0, 200));
+  console.log('set_parent', JSON.stringify(await call('set_parent', { nodeId: c.result.id, parentId: p.result.id, x: 20, y: 20 })).slice(0, 300));
+  const info = await call('get_node_info', { nodeId: p.result.id });
+  console.log('parent children', (info.result.children || []).map(k => k.name));
+  await call('delete_node', { nodeId: p.result.id });
+  ws.close(); process.exit(0);
+})();

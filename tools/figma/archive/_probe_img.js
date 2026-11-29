@@ -1,0 +1,20 @@
+const fs = require('fs');
+const WS = require('C:/Users/程国栋/AppData/Local/figma-talk-mcp/node_modules/ws');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  const ws = new WS('ws://127.0.0.1:3055');
+  await new Promise((r) => ws.on('open', r));
+  const waiters = new Map();
+  ws.on('message', (raw) => { let d; try { d = JSON.parse(raw.toString()); } catch { return; } const m = d.message; if (m && m.id && waiters.has(m.id)) { waiters.get(m.id)(m); waiters.delete(m.id); } });
+  ws.send(JSON.stringify({ type: 'join', channel: 'doubao-canvas' })); await sleep(300);
+  let seq = 0;
+  const call = (cmd, params, t = 20000) => new Promise((res) => { const id = 'p' + (++seq); waiters.set(id, res); ws.send(JSON.stringify({ type: 'message', message: { id, command: cmd, params } })); setTimeout(() => { if (waiters.has(id)) { waiters.delete(id); res({ error: 'TIMEOUT' }); } }, t); });
+  const fr = await call('create_rectangle', { x: 22000, y: 22000, width: 160, height: 90, name: 'tmp-img' });
+  const b64 = fs.readFileSync('C:/Users/程国栋/Desktop/new-chat/img/ember.jpg').toString('base64');
+  console.log('set_image_fill', JSON.stringify(await call('set_image_fill', { nodeId: fr.result.id, imageBase64: b64, scaleMode: 'FILL' })).slice(0, 300));
+  console.log('create_page', JSON.stringify(await call('create_page', { name: 'tmp-page' })).slice(0, 200));
+  const ex = await call('export_node_as_image', { nodeId: fr.result.id, scale: 2 }, 30000);
+  if (ex.result && ex.result.imageData) fs.writeFileSync('C:/Users/程国栋/Desktop/new-chat/figma/probe-img.png', Buffer.from(ex.result.imageData, 'base64'));
+  await call('delete_node', { nodeId: fr.result.id });
+  ws.close(); process.exit(0);
+})();

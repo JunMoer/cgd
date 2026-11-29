@@ -1,0 +1,13 @@
+{
+  "name": "豆包 · 高保真写入 1440",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma", "figjam", "dev"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["http://localhost:3057"],
+    "devAllowedDomains": ["http://localhost:3057"],
+    "reasoning": "Reads local high-resolution screen renders from a localhost server to place them into the Figma file."
+  }
+}

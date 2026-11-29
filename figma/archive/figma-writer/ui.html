@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body{margin:0;background:#111;color:#eee;font:12px/1.6 -apple-system,"Microsoft YaHei",sans-serif;padding:14px}
+  h1{font-size:14px;margin:0 0 10px;color:#d8ff4d;letter-spacing:.5px}
+  pre{white-space:pre-wrap;word-break:break-all;margin:0;font:11px/1.6 ui-monospace,Consolas,monospace;color:#bbb;max-height:340px;overflow:auto}
+</style>
+</head>
+<body>
+<h1>豆包 · 矢量重建</h1>
+<pre id="log">启动中…</pre>
+<script>
+  const el = document.getElementById('log');
+  let first = true;
+  window.onmessage = (e) => {
+    const m = e.data.pluginMessage;
+    if (!m || m.type !== 'log') return;
+    if (first) { el.textContent = ''; first = false; }
+    el.textContent += m.msg + '\n';
+    el.scrollTop = el.scrollHeight;
+  };
+</script>
+</body>
+</html>
