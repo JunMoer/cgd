@@ -133,12 +133,12 @@ export function useScreenDeck({ reduced, compact, vh }) {
         s.style.transform = ''
         if (x < -0.55 && !jumping) reset(s)
       } else {
-        /* 旧屏保持不透明，新屏用自下而上的裁切揭幕盖上来：不透明、不叠影、不露白底 */
+        /* 旧屏保持不透明，新屏从顶部向下揭幕；避免底部内容先出现时，中间形成大块空白带。 */
         o = 1
         s.style.transform = ''
         if (x < 0) {
           const revealPct = Math.max(0, Math.min(100, -x * 100))
-          s.style.clipPath = 'inset(' + revealPct.toFixed(3) + '% 0 0 0)'
+          s.style.clipPath = 'inset(0 0 ' + revealPct.toFixed(3) + '% 0)'
         } else {
           s.style.clipPath = ''
         }
