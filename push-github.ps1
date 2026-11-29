@@ -1,4 +1,4 @@
-# 把本地改动提交并推送到 GitHub（触发 Pages 自动构建）
+﻿# 把本地改动提交并推送到 GitHub（触发 Pages 自动构建）
 # 用法：双击 push-github.bat，或 pwsh -File .\push-github.ps1 -Message "说明"
 param([string]$Message)
 
