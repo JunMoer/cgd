@@ -39,6 +39,7 @@
         <p class="home-intro" data-rv>一个关于创意、设计与技术的个人空间。<br>在这里记录灵感，实验想法，并把它们变成真实的作品。</p>
         <div class="home-actions" data-rv>
           <a class="home-primary" href="#s1">EXPLORE SELECTED WORKS <span>↗</span></a>
+          <button class="home-arcade" type="button" @click="openArcade()">PLAY FOUR GAMES <span>▸</span></button>
           <a class="home-secondary" href="#s4">MORE ABOUT ME <span>↓</span></a>
         </div>
         <div class="home-index" data-rv>
@@ -50,24 +51,24 @@
       <div class="home-visual" data-rv aria-label="精选创作视觉预览">
         <div class="home-visual__top">
           <span>SELECTED VISUALS</span>
-          <span>FIG. 001—004</span>
+          <span>FOUR PLAYABLE BUILDS</span>
         </div>
-        <a class="home-art home-art--main" href="#s1" aria-label="查看精选作品">
-          <img src="/img/ember.jpg" alt="幻境余烬项目视觉" />
-          <span class="home-art__number">01 / GAME</span>
-          <span class="home-art__caption">WORLDS<br>TO EXPLORE</span>
+        <a class="home-art home-art--main" href="#s1" aria-label="查看四款小游戏">
+          <img src="/img/games/breakout.png" alt="打砖块游戏画面" />
+          <span class="home-art__number">01 / BRICK BREAK</span>
+          <span class="home-art__caption">FOUR GAMES<br>TO PLAY</span>
           <span class="home-art__arrow">↗</span>
         </a>
-        <a class="home-art home-art--side" href="#s1" aria-label="查看交互作品">
-          <img src="/img/timegap.jpg" alt="时隙之门项目视觉" />
-          <span class="home-art__number">02 / INTERACTION</span>
+        <a class="home-art home-art--side" href="#s1" aria-label="查看贪吃蛇游戏">
+          <img src="/img/games/snake.png" alt="贪吃蛇游戏画面" />
+          <span class="home-art__number">02 / PIXEL SNAKE</span>
         </a>
         <div class="home-visual__note">
           <span class="home-visual__note-mark">✳</span>
-          <span>DESIGN<br>MEETS<br>FUNCTION.</span>
+          <span>PLAY<br>TEST<br>REPEAT.</span>
         </div>
         <div class="home-visual__foot">
-          <span>SELECTED WORKS / ONGOING EXPERIMENTS</span>
+          <span>FOUR BROWSER GAMES / READY TO PLAY</span>
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
       </div>
@@ -87,3 +88,7 @@
   <div class="scroll-hint home-scroll-hint">SCROLL TO DISCOVER <span>↓</span></div>
 </section>
 </template>
+
+<script setup>
+import { openArcade } from '../../composables/useArcade'
+</script>

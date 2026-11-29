@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<title>像素贪吃蛇 · PIXEL SNAKE</title>
+<style>
+  :root{ --ink:#0b0d16; --gold:#ffcc4d; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:var(--ink)}
+  body{
+    display:grid;place-items:center;
+    background:radial-gradient(120% 80% at 50% 0%,#132a24 0%,#0b0d16 62%);
+    color:#e8ecf8;
+    font-family:"Courier New",ui-monospace,SFMono-Regular,monospace;
+    -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;
+  }
+  .stage{
+    position:relative;width:min(94vw,63vh);width:min(94vw,63dvh);aspect-ratio:2/3;height:auto;
+    border:4px solid #1d2743;background:#0e1424;overflow:hidden;touch-action:none;
+    box-shadow:0 0 0 4px #070a12,0 18px 50px rgba(0,0,0,.6),0 0 60px rgba(111,227,138,.08);
+  }
+  canvas{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+  .hud{position:absolute;top:0;left:0;right:0;height:9.1%;display:flex;align-items:center;justify-content:space-between;
+       padding:0 12px;font-size:11px;letter-spacing:1.5px;color:#7f8db3;pointer-events:none}
+  .hud b{display:block;font-size:17px;color:#fff;letter-spacing:1px;line-height:1.15;font-weight:700}
+  .hud .cell{text-align:center;min-width:56px}
+  .hud .cell:first-child{text-align:left}
+  .hud .cell:last-child{text-align:right}
+  .overlay{position:absolute;inset:0;display:grid;place-items:center;padding:22px;z-index:5;text-align:center;
+    background:rgba(7,10,18,.87);animation:fade .16s ease}
+  .overlay.hide{display:none}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .panel{max-width:94%}
+  .panel h1{font-size:clamp(19px,5.2vw,30px);letter-spacing:3px;color:#7ee89b;text-shadow:3px 3px 0 #16512c;margin-bottom:12px}
+  .panel p{font-size:12px;line-height:2.1;color:#9aa7c7;letter-spacing:.5px;margin-bottom:20px}
+  .btn{font-family:inherit;font-weight:700;font-size:14px;letter-spacing:3px;color:#07140c;background:#7ee89b;
+       border:0;padding:13px 26px;cursor:pointer;
+       box-shadow:inset -4px -4px 0 #3f9c5e,inset 4px 4px 0 #c8ffd8,0 4px 0 #070a12}
+  .btn:active{transform:translateY(3px);box-shadow:inset -4px -4px 0 #3f9c5e,inset 4px 4px 0 #c8ffd8,0 1px 0 #070a12}
+  .hint{margin-top:16px;font-size:11px;color:#5d6a8c;letter-spacing:1px;line-height:1.9}
+  .back{position:absolute;left:6px;bottom:6px;z-index:6;font-size:11px;letter-spacing:1px;color:#5d6a8c;text-decoration:none;padding:6px}
+  .back:hover{color:var(--gold)}
+  .fx{position:absolute;inset:0;z-index:4;pointer-events:none;
+    background:
+      repeating-linear-gradient(180deg,rgba(0,0,0,.20) 0 1px,rgba(0,0,0,0) 1px 3px),
+      radial-gradient(115% 88% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.45) 100%),
+      linear-gradient(118deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 38%);
+    mix-blend-mode:multiply;}
+  .sig{position:absolute;right:8px;bottom:8px;z-index:6;font-size:9px;letter-spacing:2px;color:#3d4763;pointer-events:none}
+  .sig b{color:#5d6a8c}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <canvas id="cv"></canvas>
+  <div class="hud">
+    <div class="cell"><span>SCORE</span><b id="hScore">0</b></div>
+    <div class="cell"><span>LENGTH</span><b id="hLen">3</b></div>
+    <div class="cell"><span>BEST</span><b id="hBest">0</b></div>
+  </div>
+  <div class="overlay" id="ov">
+    <div class="panel">
+      <h1 id="ovTitle">PIXEL SNAKE</h1>
+      <p id="ovDesc">方向键 / WASD 转向，手机滑动屏幕<br>吃到果实变长，金果 = 3 分</p>
+      <button class="btn" id="ovBtn">开始游戏</button>
+      <div class="hint" id="ovHint">空格 开始 · P 暂停 · M 静音</div>
+    </div>
+  </div>
+  <a class="back" href="#" onclick="try{parent.postMessage({t:'arcade-back'},'*')}catch(e){}return false">◀ 返回展厅</a>
+  <div class="fx"></div>
+  <div class="sig">MIDNIGHT ARCADE <b>■</b> 02</div>
+</div>
+<script>
+(function(){
+'use strict';
+var cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+var COLS=22,ROWS=28,CELL=16,OY=48,BOTBAR=32;
+var W=COLS*CELL,H=ROWS*CELL+OY+BOTBAR;
+cv.width=W;cv.height=H;ctx.imageSmoothingEnabled=false;
+
+var stage=document.getElementById('stage');
+var hScore=document.getElementById('hScore'),hLen=document.getElementById('hLen'),hBest=document.getElementById('hBest');
+var ov=document.getElementById('ov'),ovTitle=document.getElementById('ovTitle'),ovDesc=document.getElementById('ovDesc'),
+    ovBtn=document.getElementById('ovBtn'),ovHint=document.getElementById('ovHint');
+
+function clamp(v,a,b){return v<a?a:(v>b?b:v);}
+function rnd(a,b){return a+Math.random()*(b-a);}
+
+/* ---- 音效 ---- */
+var actx=null,muted=false;
+function audio(){
+  if(!actx){ try{ actx=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){ actx=null; } }
+  if(actx&&actx.state==='suspended') actx.resume();
+  return actx;
+}
+function sfx(freq,dur,type,vol){
+  if(muted) return;
+  var a=audio(); if(!a) return;
+  dur=dur||0.07; type=type||'square'; vol=(vol==null?0.05:vol);
+  var t=a.currentTime,o=a.createOscillator(),g=a.createGain();
+  o.type=type;
+  o.frequency.setValueAtTime(freq,t);
+  o.frequency.exponentialRampToValueAtTime(Math.max(40,freq*0.65),t+dur);
+  g.gain.setValueAtTime(vol,t);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  o.connect(g);g.connect(a.destination);
+  o.start(t);o.stop(t+dur+0.02);
+}
+
+/* ---- 状态 ---- */
+var state='menu';
+var snake=[],dir={c:1,r:0},queue=[],prevTail=null;
+var stepMs=150,acc=0;
+var food={c:5,r:5,golden:false};
+var eaten=0,score=0,parts=[],pops=[],shake=0,flash=0;
+var best=+(localStorage.getItem('pb_snake_best')||0);
+
+function cen(cell){ return {x:cell.c*CELL+CELL/2, y:OY+cell.r*CELL+CELL/2}; }
+function lerpC(a,b,t){ return {x:(a.c+(b.c-a.c)*t)*CELL+CELL/2, y:OY+(a.r+(b.r-a.r)*t)*CELL+CELL/2}; }
+
+function syncHud(){
+  hScore.textContent=score;
+  hLen.textContent=snake.length;
+  hBest.textContent=best;
+}
+function showOverlay(title,desc,btn,hint){
+  ovTitle.textContent=title;
+  ovDesc.innerHTML=desc;
+  ovBtn.textContent=btn;
+  ovHint.style.display=hint?'none':'block';
+  ov.classList.remove('hide');
+}
+function hideOverlay(){ ov.classList.add('hide'); }
+
+function placeFood(){
+  var free=[];
+  for(var r=0;r<ROWS;r++){
+    for(var c=0;c<COLS;c++){
+      var hit=false;
+      for(var i=0;i<snake.length;i++){ if(snake[i].c===c&&snake[i].r===r){ hit=true;break; } }
+      if(!hit) free.push({c:c,r:r});
+    }
+  }
+  if(!free.length) return;
+  var p=free[(Math.random()*free.length)|0];
+  food={c:p.c,r:p.r,golden:((eaten+1)%5===0)};
+}
+
+function startGame(){
+  snake=[{c:10,r:15},{c:9,r:15},{c:8,r:15}];
+  dir={c:1,r:0};queue=[];prevTail=null;
+  eaten=0;score=0;acc=0;stepMs=150;parts=[];pops=[];shake=0;flash=0;
+  placeFood();syncHud();
+  state='play';hideOverlay();audio();sfx(560,0.08,'square',0.05);
+}
+
+function pushDir(d){
+  var last=queue.length?queue[queue.length-1]:dir;
+  if(d.c===-last.c&&d.r===-last.r) return;
+  if(d.c===last.c&&d.r===last.r) return;
+  if(queue.length<2) queue.push(d);
+}
+
+function burst(x,y,color,n){
+  for(var i=0;i<n;i++){
+    parts.push({x:x,y:y,vx:rnd(-120,120),vy:rnd(-150,30),life:rnd(0.25,0.6),max:0.6,size:rnd(2,4),color:color});
+  }
+}
+
+function step(){
+  if(queue.length) dir=queue.shift();
+  var head=snake[0];
+  var nh={c:head.c+dir.c,r:head.r+dir.r};
+
+  if(nh.c<0||nh.c>=COLS||nh.r<0||nh.r>=ROWS){ die('撞墙了'); return; }
+
+  var grow=(nh.c===food.c&&nh.r===food.r);
+  var limit=grow?snake.length:snake.length-1;
+  for(var i=0;i<limit;i++){
+    if(snake[i].c===nh.c&&snake[i].r===nh.r){ die('咬到自己了'); return; }
+  }
+
+  snake.unshift(nh);
+  if(grow){
+    prevTail=null;
+    eaten++;
+    score+=food.golden?60:10;
+    var p=cen(nh);
+    burst(p.x,p.y,food.golden?'#ffd93d':'#ff5c7a',food.golden?18:10);
+    pops.push({x:p.x,y:p.y-10,txt:'+'+(food.golden?60:10),life:0.9,max:0.9,gold:food.golden});
+    sfx(food.golden?980:720,0.08,'square',0.06);
+    shake=Math.max(shake,food.golden?5:3);
+    stepMs=Math.max(68,150-eaten*2.4);
+    placeFood();
+    syncHud();
+  }else{
+    prevTail=snake.pop();
+  }
+}
+
+function die(reason){
+  state='over';
+  shake=10;flash=1;
+  sfx(140,0.4,'sawtooth',0.08);
+  if(score>best){ best=score; try{localStorage.setItem('pb_snake_best',best);}catch(e){} }
+  syncHud();
+  showOverlay('GAME OVER','蛇长 '+snake.length+'　得分 <b style="color:#ffcc4d">'+score+'</b><br>最高 '+best+'　'+reason,'再来一局');
+}
+
+/* ---- 更新 ---- */
+function update(dt){
+  if(state==='play'){
+    acc+=dt*1000;
+    var guard=0;
+    while(acc>=stepMs&&guard<4){
+      acc-=stepMs;
+      step();
+      guard++;
+      if(state!=='play') break;
+    }
+    if(acc>stepMs*3) acc=0;
+  }
+
+  for(var i=parts.length-1;i>=0;i--){
+    var q=parts[i];
+    q.life-=dt;
+    if(q.life<=0){ parts.splice(i,1); continue; }
+    q.vy+=520*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;
+  }
+  for(var pi=pops.length-1;pi>=0;pi--){
+    pops[pi].life-=dt;
+    pops[pi].y-=28*dt;
+    if(pops[pi].life<=0) pops.splice(pi,1);
+  }
+  if(shake>0) shake=Math.max(0,shake-dt*26);
+  if(flash>0) flash=Math.max(0,flash-dt*3);
+}
+
+/* ---- 绘制 ---- */
+var APPLE=[
+  '..1111..',
+  '.111111.',
+  '11111111',
+  '11122111',
+  '11111111',
+  '11111111',
+  '.111111.',
+  '..1111..'
+];
+var GOLD=['#ffd93d','#ffe9a8'];
+var RED=['#ff5c7a','#ffd1d9'];
+
+function drawSprite(rows,pal,x,y,s){
+  for(var r=0;r<rows.length;r++){
+    var row=rows[r];
+    for(var c=0;c<row.length;c++){
+      var ch=row.charAt(c);
+      if(ch==='.'||ch===' ') continue;
+      var col=pal[ch==='1'?0:1];
+      if(!col) continue;
+      ctx.fillStyle=col;
+      ctx.fillRect(x+c*s,y+r*s,s,s);
+    }
+  }
+}
+
+function pathPoints(t){
+  var n=snake.length;
+  var pts=[];
+  if(n===0) return pts;
+  if(n===1){ pts.push(cen(snake[0]));return pts; }
+  pts.push(lerpC(snake[1],snake[0],t));
+  for(var i=1;i<n;i++) pts.push(cen(snake[i]));
+  if(prevTail){
+    var end=lerpC(prevTail,snake[n-1],t);
+    pts.push(end);
+  }
+  return pts;
+}
+
+function strokePath(pts,w,color){
+  if(pts.length<2){
+    if(pts.length===1){ ctx.fillStyle=color;ctx.fillRect(pts[0].x-w/2,pts[0].y-w/2,w,w); }
+    return;
+  }
+  ctx.strokeStyle=color;
+  ctx.lineWidth=w;
+  ctx.lineJoin='round';
+  ctx.lineCap='round';
+  ctx.beginPath();
+  ctx.moveTo(pts[0].x,pts[0].y);
+  for(var i=1;i<pts.length;i++) ctx.lineTo(pts[i].x,pts[i].y);
+  ctx.stroke();
+}
+
+function draw(){
+  ctx.save();
+  if(shake>0.2) ctx.translate(rnd(-shake,shake),rnd(-shake,shake));
+
+  ctx.fillStyle='#0b1520';ctx.fillRect(-24,-24,W+48,H+48);
+
+  /* 棋盘底纹 */
+  for(var r=0;r<ROWS;r++){
+    for(var c=0;c<COLS;c++){
+      if((r+c)%2===0){ ctx.fillStyle='#0c171c';ctx.fillRect(c*CELL,OY+r*CELL,CELL,CELL); }
+    }
+  }
+  ctx.fillStyle='#14262a';
+  for(var y=OY;y<H;y+=CELL){ for(var x=0;x<W;x+=CELL){ ctx.fillRect(x,y,1,1); } }
+
+  /* 食物 */
+  var f=cen(food);
+  var pulse=(Math.sin(performance.now()/220)+1)/2;
+  if(food.golden){
+    ctx.fillStyle='rgba(255,217,61,'+(0.12+pulse*0.18)+')';
+    ctx.fillRect(f.x-13,f.y-13,26,26);
+  }
+  drawSprite(APPLE,food.golden?GOLD:RED,f.x-8,f.y-8,2);
+  ctx.fillStyle=food.golden?'#8a6d00':'#2f7d52';
+  ctx.fillRect(f.x-1,f.y-11,2,3);
+  ctx.fillStyle='#7bd88f';
+  ctx.fillRect(f.x-1,f.y-11,5,2);
+
+  /* 蛇身 */
+  var t=state==='play'?clamp(acc/stepMs,0,1):0;
+  var pts=pathPoints(t);
+  strokePath(pts,CELL*0.88,'#123b26');
+  strokePath(pts,CELL*0.62,'#4ec97a');
+  strokePath(pts,CELL*0.30,'#9df0b4');
+
+  /* 头 */
+  if(pts.length){
+    var h=pts[0];
+    ctx.fillStyle='#4ec97a';
+    ctx.fillRect(h.x-CELL*0.48,h.y-CELL*0.48,CELL*0.96,CELL*0.96);
+    ctx.fillStyle='#9df0b4';
+    ctx.fillRect(h.x-CELL*0.32,h.y-CELL*0.32,CELL*0.64,CELL*0.64);
+    var ex=dir.c*4,ey=dir.r*4;
+    var px=dir.r!==0?4:0, py=dir.c!==0?4:0;
+    ctx.fillStyle='#0b1520';
+    ctx.fillRect(h.x+ex-3+px,h.y+ey-3+py,3,3);
+    ctx.fillRect(h.x+ex-3-px,h.y+ey-3-py,3,3);
+    if(dir.c===0&&dir.r===0){ ctx.fillRect(h.x-3,h.y-3,3,3); }
+  }
+
+  /* 粒子 */
+  for(var i=0;i<parts.length;i++){
+    var p=parts[i];
+    ctx.globalAlpha=clamp(p.life/p.max,0,1);
+    ctx.fillStyle=p.color;
+    ctx.fillRect(p.x,p.y,p.size,p.size);
+  }
+  ctx.globalAlpha=1;
+
+  /* 分数飘字 */
+  ctx.font='bold 13px "Courier New",monospace';
+  ctx.textAlign='center';
+  for(var pi2=0;pi2<pops.length;pi2++){
+    var po=pops[pi2];
+    ctx.globalAlpha=clamp(po.life/po.max,0,1);
+    ctx.fillStyle=po.gold?'#ffd93d':'#ffffff';
+    ctx.fillText(po.txt,po.x,po.y);
+  }
+  ctx.textAlign='left';
+  ctx.globalAlpha=1;
+
+  if(flash>0){ ctx.fillStyle='rgba(255,90,110,'+(flash*0.28)+')';ctx.fillRect(0,0,W,H); }
+  ctx.restore();
+
+  /* 顶栏 */
+  ctx.fillStyle='#08111a';ctx.fillRect(0,0,W,OY-2);
+  ctx.fillStyle='#16323a';ctx.fillRect(0,OY-2,W,2);
+  ctx.fillStyle='#1d3b44';
+  for(var g=0;g<W;g+=12) ctx.fillRect(g,OY-4,6,2);
+
+  ctx.fillStyle='#08111a';ctx.fillRect(0,H-BOTBAR,W,BOTBAR);
+  ctx.fillStyle='#16323a';ctx.fillRect(0,H-BOTBAR,W,2);
+}
+
+/* ---- 循环 ---- */
+var last=0;
+function loop(ts){
+  requestAnimationFrame(loop);
+  if(!last) last=ts;
+  var dt=(ts-last)/1000;last=ts;
+  if(dt>0.05) dt=0.05;
+  update(dt);
+  draw();
+}
+requestAnimationFrame(loop);
+
+/* ---- 输入 ---- */
+var DIRS={left:{c:-1,r:0},right:{c:1,r:0},up:{c:0,r:-1},down:{c:0,r:1}};
+document.addEventListener('keydown',function(e){
+  var k=e.key;
+  if(k==='ArrowLeft'||k==='a'||k==='A'){ pushDir(DIRS.left);e.preventDefault(); }
+  else if(k==='ArrowRight'||k==='d'||k==='D'){ pushDir(DIRS.right);e.preventDefault(); }
+  else if(k==='ArrowUp'||k==='w'||k==='W'){ pushDir(DIRS.up);e.preventDefault(); }
+  else if(k==='ArrowDown'||k==='s'||k==='S'){ pushDir(DIRS.down);e.preventDefault(); }
+  else if(k===' '){
+    e.preventDefault();
+    if(state==='menu'||state==='over') startGame();
+    else if(state==='pause') resume();
+  }
+  else if(k==='p'||k==='P'||k==='Escape'){
+    if(state==='play') pause();
+    else if(state==='pause') resume();
+  }
+  else if(k==='m'||k==='M'){ muted=!muted; }
+});
+
+var sx=0,sy=0,swiping=false;
+stage.addEventListener('pointerdown',function(e){ sx=e.clientX;sy=e.clientY;swiping=true;audio(); });
+stage.addEventListener('pointerup',function(e){
+  if(!swiping) return;
+  swiping=false;
+  var dx=e.clientX-sx,dy=e.clientY-sy;
+  if(Math.abs(dx)<18&&Math.abs(dy)<18) return;
+  if(Math.abs(dx)>Math.abs(dy)) pushDir(dx>0?DIRS.right:DIRS.left);
+  else pushDir(dy>0?DIRS.down:DIRS.up);
+});
+
+function pause(){ if(state!=='play') return; state='pause';showOverlay('PAUSED','按 空格 / P 继续','继续',true); }
+function resume(){ state='play';hideOverlay(); }
+ovBtn.addEventListener('click',function(){
+  audio();
+  if(state==='menu'||state==='over') startGame();
+  else if(state==='pause') resume();
+});
+document.addEventListener('visibilitychange',function(){ if(document.hidden) pause(); });
+
+/* 初始化 */
+snake=[{c:10,r:15},{c:9,r:15},{c:8,r:15}];
+placeFood();
+syncHud();
+if(best>0) ovHint.textContent='最高纪录 '+best+'　|　空格 开始 · P 暂停 · M 静音';
+})();
+</script>
+</body>
+</html>

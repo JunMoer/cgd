@@ -1,6 +1,8 @@
 <script setup>
 import { ref } from 'vue'
-import { projects, articles } from '../../data/content.js'
+import { articles } from '../../data/content.js'
+import { minigames } from '../../data/minigames.js'
+import { openArcade } from '../../composables/useArcade'
 const isMessageOpen = ref(false)
 const isLoading = ref(false)
 const isSending = ref(false)
@@ -69,10 +71,10 @@ async function submitMessage() {
     </header>
     <div class="archive-intro" data-rv><span>AN OPEN-ENDED INDEX</span><p>作品、实验与文字记录的集合。这里保存想法的不同形态，也为尚未完成的部分留一个位置。</p></div>
     <div class="archive-projects">
-      <article v-for="(project, index) in projects" :key="project.id" class="archive-project" data-rv>
-        <a class="archive-project__image" href="#s1" :aria-label="`在作品页查看${project.title}`"><img :src="project.image" :alt="project.title"><span>PROJECT / 0{{ index + 1 }}</span><b>↗</b></a>
-        <div class="archive-project__info"><div><p>{{ project.category }}</p><h3>{{ project.title }}</h3></div><span>CONCEPT</span></div>
-        <p class="archive-project__summary">{{ project.summary }}</p>
+      <article v-for="game in minigames" :key="game.id" class="archive-project" data-rv>
+        <button class="archive-project__image" type="button" @click="openArcade(game.id)" :aria-label="`开始玩${game.title}`"><img :src="game.cover" :alt="game.title"><span>GAME / {{ game.no }}</span><b>↗</b></button>
+        <div class="archive-project__info"><div><p>{{ game.tag }}</p><h3>{{ game.title }}</h3></div><span>PLAYABLE</span></div>
+        <p class="archive-project__summary">{{ game.blurb }}</p>
       </article>
     </div>
     <div class="archive-bottom">

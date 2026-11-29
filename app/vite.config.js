@@ -2,11 +2,11 @@ import { fileURLToPath, URL } from 'node:url'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
-// 生产构建部署在 https://junmoer.github.io/cgd/ 子路径下，
-// 开发服务器仍在根路径，避免本地访问变成 /cgd/ 前缀。
+// GitHub Pages 部署在 /cgd/ 子路径，ECS 部署在根路径。
+// 通过 BASE_PATH 环境变量覆盖，未设置时构建默认走 /cgd/。
 export default defineConfig(({ command }) => ({
   plugins: [vue()],
-  base: command === 'build' ? '/cgd/' : '/',
+  base: process.env.BASE_PATH || (command === 'build' ? '/cgd/' : '/'),
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

@@ -26,7 +26,7 @@
 <!-- ========== 00 / HOME ========== -->
   <Screen00Home />
 
-  <!-- 01 / FEATURED GAMES -->
+  <!-- 01 / FOUR PLAYABLE GAMES -->
   <Screen01Games />
 
   <!-- 02 / STACK -->
@@ -41,10 +41,13 @@
   <!-- 05 / SHIP LOG -->
   <Screen05ShipLog />
 
+  <!-- 四款浏览器小游戏体验层 -->
+  <ArcadeOverlay />
+
 <nav class="dots" aria-label="分屏导航">
   <a href="#s0" class="on" title="00 HOME"></a>
-  <a href="#s1" title="01 GAMES"></a>
-  <a href="#s2" title="02 STACK"></a>
+  <a href="#s1" title="01 PLAYABLE GAMES"></a>
+  <a href="#s2" title="02 EXPERIMENTS"></a>
   <a href="#s3" title="03 DEVLOG"></a>
   <a href="#s4" title="04 ABOUT"></a>
   <a href="#s5" title="05 SHIP LOG"></a>
@@ -63,6 +66,7 @@ import {
   Screen04About,
   Screen05ShipLog,
 } from './components/screens'
+import ArcadeOverlay from './components/ArcadeOverlay.vue'
 import { useSiteRuntime } from './composables/useSiteRuntime'
 
 useSiteRuntime()

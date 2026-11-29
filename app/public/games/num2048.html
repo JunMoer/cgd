@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<title>像素 2048 · PIXEL 2048</title>
+<style>
+  :root{ --ink:#0b0d16; --gold:#ffcc4d; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:var(--ink)}
+  body{
+    display:grid;place-items:center;
+    background:radial-gradient(120% 80% at 50% 0%,#241b2e 0%,#0b0d16 62%);
+    color:#e8ecf8;
+    font-family:"Courier New",ui-monospace,SFMono-Regular,monospace;
+    -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;
+  }
+  .stage{
+    position:relative;width:min(94vw,63vh);width:min(94vw,63dvh);aspect-ratio:2/3;height:auto;
+    border:4px solid #2b2440;background:#0e1424;overflow:hidden;touch-action:none;
+    display:flex;flex-direction:column;justify-content:center;gap:10px;padding:12px;
+    box-shadow:0 0 0 4px #070a12,0 18px 50px rgba(0,0,0,.6),0 0 60px rgba(167,139,250,.1);
+  }
+  .top{display:flex;align-items:stretch;gap:8px;padding:0 2px}
+  .brand{display:flex;justify-content:space-between;align-items:baseline;padding:0 2px;margin-bottom:-2px;
+    font-size:9px;letter-spacing:2.4px;color:#48547a}
+  .brand b{color:#8b9ac0;font-weight:700}
+  .box{flex:1;background:#141c2f;border:3px solid #232f4e;padding:6px 8px;text-align:center}
+  .box span{display:block;font-size:10px;letter-spacing:2px;color:#7f8db3}
+  .box b{display:block;font-size:20px;color:#fff;line-height:1.25;letter-spacing:1px}
+  .box.best b{color:var(--gold)}
+  .board{
+    position:relative;width:100%;aspect-ratio:1;
+    background:#141c2f;border:4px solid #232f4e;
+    box-shadow:inset 0 0 0 3px #0d1422;
+    container-type:inline-size;
+    --g:2.4cqw;
+  }
+  .slots{position:absolute;inset:var(--g);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g)}
+  .slots i{background:#0f1728;border:2px solid #1b2740}
+  .tile{
+    position:absolute;left:var(--g);top:var(--g);z-index:1;
+    width:calc((100% - 5*var(--g))/4);
+    height:calc((100% - 5*var(--g))/4);
+    display:grid;place-items:center;
+    font-size:min(6.4vw,26px);
+    font-size:11cqw;
+    font-weight:700;line-height:1;
+    transform:translate(calc(var(--c) * (100% + var(--g))),calc(var(--r) * (100% + var(--g))));
+    transition:transform .11s ease-out;
+    box-shadow:inset 0 3px 0 rgba(255,255,255,.35),inset 0 -3px 0 rgba(0,0,0,.18);
+    will-change:transform;
+  }
+  .tile.d3{font-size:8.6cqw}
+  .tile.d4{font-size:6.6cqw}
+  .tile.pop{animation:pop .16s ease-out}
+  @keyframes pop{0%{transform:translate(calc(var(--c) * (100% + var(--g))),calc(var(--r) * (100% + var(--g)))) scale(.82)}
+    100%{transform:translate(calc(var(--c) * (100% + var(--g))),calc(var(--r) * (100% + var(--g)))) scale(1)}}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px;font-size:10.5px;color:#5d6a8c;letter-spacing:.5px}
+  .mini{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:2px;color:#0b0d16;background:#a78bfa;
+    border:0;padding:8px 12px;cursor:pointer;box-shadow:inset -3px -3px 0 #6c4fd0,inset 3px 3px 0 #cfc0ff}
+  .mini:active{transform:translateY(2px)}
+  .overlay{position:absolute;inset:0;display:grid;place-items:center;padding:22px;z-index:9;text-align:center;
+    background:rgba(7,10,18,.88);animation:fade .16s ease}
+  .overlay.hide{display:none}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .panel h1{font-size:clamp(20px,5.4vw,30px);letter-spacing:3px;color:var(--gold);text-shadow:3px 3px 0 #6b4b00;margin-bottom:12px}
+  .panel p{font-size:12px;line-height:2.1;color:#9aa7c7;margin-bottom:20px;letter-spacing:.5px}
+  .btn{font-family:inherit;font-weight:700;font-size:14px;letter-spacing:3px;color:#151005;background:var(--gold);
+       border:0;padding:13px 26px;cursor:pointer;
+       box-shadow:inset -4px -4px 0 #c69a20,inset 4px 4px 0 #ffe9a8,0 4px 0 #070a12}
+  .btn:active{transform:translateY(3px)}
+  .back{position:absolute;left:6px;bottom:6px;z-index:10;font-size:11px;letter-spacing:1px;color:#5d6a8c;text-decoration:none;padding:6px}
+  .back:hover{color:var(--gold)}
+  .fx{position:absolute;inset:0;z-index:6;pointer-events:none;
+    background:
+      repeating-linear-gradient(180deg,rgba(0,0,0,.16) 0 1px,rgba(0,0,0,0) 1px 3px),
+      radial-gradient(115% 88% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.42) 100%),
+      linear-gradient(118deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 38%);
+    mix-blend-mode:multiply;}
+  .sig{position:absolute;right:8px;bottom:8px;z-index:7;font-size:9px;letter-spacing:2px;color:#3d4763;pointer-events:none}
+  .sig b{color:#5d6a8c}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="brand"><b>PIXEL 2048</b><span>4 × 4 MERGE</span></div>
+  <div class="top">
+    <div class="box"><span>SCORE</span><b id="hScore">0</b></div>
+    <div class="box best"><span>BEST</span><b id="hBest">0</b></div>
+  </div>
+
+  <div class="board" id="board">
+    <div class="slots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <div class="foot">
+    <span id="footHint">方向键 / WASD 或滑动屏幕</span>
+    <button class="mini" id="btnReset">重开</button>
+  </div>
+
+  <div class="overlay hide" id="ov">
+    <div class="panel">
+      <h1 id="ovTitle">GAME OVER</h1>
+      <p id="ovDesc">再来一局？</p>
+      <button class="btn" id="ovBtn">重新开始</button>
+    </div>
+  </div>
+
+  <a class="back" href="#" onclick="try{parent.postMessage({t:'arcade-back'},'*')}catch(e){}return false">◀ 返回展厅</a>
+  <div class="fx"></div>
+  <div class="sig">MIDNIGHT ARCADE <b>■</b> 03</div>
+</div>
+<script>
+(function(){
+'use strict';
+var boardEl=document.getElementById('board');
+var hScore=document.getElementById('hScore'),hBest=document.getElementById('hBest');
+var ov=document.getElementById('ov'),ovTitle=document.getElementById('ovTitle'),ovDesc=document.getElementById('ovDesc'),ovBtn=document.getElementById('ovBtn');
+var btnReset=document.getElementById('btnReset');
+
+var COLORS={
+  2:['#e8e2d0','#2b2b33'],4:['#f2e2b8','#2b2b33'],8:['#f7b267','#2b2318'],
+  16:['#f79b52','#2b1a10'],32:['#f2745a','#2b1210'],64:['#e0453b','#fff0ec'],
+  128:['#ffd93d','#3a2c05'],256:['#f7c948','#3a2c05'],512:['#f2b134','#3a2105'],
+  1024:['#ef8f3c','#2a1404'],2048:['#ff5c7a','#2a0510'],4096:['#a78bfa','#1a0f33'],8192:['#7bd88f','#08301a']
+};
+
+var cells=new Array(16).fill(null);
+var score=0,best=+(localStorage.getItem('pb_2048_best')||0);
+var busy=false,ended=false,won=false;
+
+function syncHud(){ hScore.textContent=score; hBest.textContent=best; }
+
+function applyStyle(el,val){
+  var c=COLORS[val]||['#7bd88f','#08301a'];
+  el.style.background=c[0];
+  el.style.color=c[1];
+  el.classList.remove('d3','d4');
+  if(val>=1000) el.classList.add('d4');
+  else if(val>=100) el.classList.add('d3');
+}
+
+function setPos(t,idx,move){
+  t.idx=idx;
+  var r=(idx/4)|0,c=idx%4;
+  if(!move){
+    t.el.style.transition='none';
+  }
+  t.el.style.setProperty('--r',r);
+  t.el.style.setProperty('--c',c);
+  if(!move){
+    void t.el.offsetWidth;
+    t.el.style.transition='';
+  }
+}
+
+function makeTile(val,idx){
+  var el=document.createElement('div');
+  el.className='tile';
+  el.textContent=val;
+  applyStyle(el,val);
+  boardEl.appendChild(el);
+  var t={val:val,idx:idx,el:el};
+  setPos(t,idx,false);
+  cells[idx]=t;
+  return t;
+}
+
+function addRandomTile(){
+  var empty=[];
+  for(var i=0;i<16;i++) if(!cells[i]) empty.push(i);
+  if(!empty.length) return null;
+  var idx=empty[(Math.random()*empty.length)|0];
+  var t=makeTile(Math.random()<0.9?2:4,idx);
+  t.el.classList.add('pop');
+  setTimeout(function(){ t.el.classList.remove('pop'); },190);
+  return t;
+}
+
+function linesFor(dir){
+  var L=[];
+  for(var k=0;k<4;k++){
+    var line=[];
+    for(var j=0;j<4;j++){
+      var r,c;
+      if(dir==='left'){ r=k;c=j; }
+      else if(dir==='right'){ r=k;c=3-j; }
+      else if(dir==='up'){ r=j;c=k; }
+      else { r=3-j;c=k; }
+      line.push(r*4+c);
+    }
+    L.push(line);
+  }
+  return L;
+}
+
+function move(dir){
+  if(busy||ended) return;
+  var L=linesFor(dir);
+  var moved=false,gain=0,merges=[];
+  var newCells=new Array(16).fill(null);
+
+  for(var li=0;li<L.length;li++){
+    var line=L[li];
+    var seq=[];
+    for(var i=0;i<4;i++){ if(cells[line[i]]) seq.push(cells[line[i]]); }
+
+    var out=[],p=0;
+    while(p<seq.length){
+      if(p+1<seq.length&&seq[p].val===seq[p+1].val){
+        out.push({val:seq[p].val*2,from:[seq[p],seq[p+1]],merged:true});
+        p+=2;
+      }else{
+        out.push({val:seq[p].val,from:[seq[p]],merged:false});
+        p++;
+      }
+    }
+
+    for(var k=0;k<out.length;k++){
+      var o=out[k],target=line[k],surv=o.from[0];
+      for(var f=0;f<o.from.length;f++) if(o.from[f].idx!==target) moved=true;
+      for(var g=0;g<o.from.length;g++) setPos(o.from[g],target,true);
+
+      if(o.merged){
+        moved=true;gain+=o.val;
+        surv.el.style.zIndex=2;
+        o.from[1].el.style.zIndex=1;
+        merges.push({survivor:surv,victim:o.from[1],val:o.val});
+      }
+      newCells[target]=surv;
+    }
+  }
+
+  if(!moved) return;
+
+  cells=newCells;
+  score+=gain;
+  if(score>best){ best=score; try{localStorage.setItem('pb_2048_best',best);}catch(e){} }
+  syncHud();
+
+  busy=true;
+  setTimeout(function(){
+    for(var m=0;m<merges.length;m++){
+      var mg=merges[m],el=mg.survivor.el;
+      mg.survivor.val=mg.val;
+      el.textContent=mg.val;
+      applyStyle(el,mg.val);
+      el.classList.add('pop');
+      (function(e){ setTimeout(function(){ e.classList.remove('pop'); },190); })(el);
+      if(mg.victim.el.parentNode) mg.victim.el.parentNode.removeChild(mg.victim.el);
+      el.style.zIndex=1;
+      if(mg.val===2048&&!won){ won=true; showWin(); }
+    }
+    addRandomTile();
+    busy=false;
+    checkEnd();
+  },118);
+}
+
+function hasMove(){
+  for(var i=0;i<16;i++){
+    if(!cells[i]) return true;
+    var r=(i/4)|0,c=i%4;
+    if(c<3&&cells[i+1]&&cells[i+1].val===cells[i].val) return true;
+    if(r<3&&cells[i+4]&&cells[i+4].val===cells[i].val) return true;
+  }
+  return false;
+}
+
+function checkEnd(){
+  if(hasMove()) return;
+  ended=true;
+  if(score>best){ best=score; try{localStorage.setItem('pb_2048_best',best);}catch(e){} syncHud(); }
+  showOverlay('GAME OVER','得分 <b style="color:#ffcc4d">'+score+'</b>　最高 '+best+'<br>棋盘已经没有可以合并的格子了','重新开始');
+}
+
+function showWin(){
+  showOverlay('2048 !','恭喜拼出 2048 方块<br>还能继续挑战更高分','继续玩',function(){ hideOverlay(); });
+}
+function showOverlay(title,desc,btn,after){
+  ovTitle.textContent=title;
+  ovDesc.innerHTML=desc;
+  ovBtn.textContent=btn;
+  ovBtn.onclick=function(){
+    hideOverlay();
+    if(title==='2048 !'&&after){ after(); return; }
+    restart();
+  };
+  ov.classList.remove('hide');
+  if(title==='2048 !'){ ovBtn.onclick=function(){ hideOverlay(); }; }
+}
+function hideOverlay(){ ov.classList.add('hide'); }
+
+function restart(){
+  for(var i=0;i<16;i++){
+    if(cells[i]&&cells[i].el.parentNode) cells[i].el.parentNode.removeChild(cells[i].el);
+  }
+  cells=new Array(16).fill(null);
+  score=0;ended=false;won=false;busy=false;
+  syncHud();hideOverlay();
+  addRandomTile();addRandomTile();
+  document.getElementById('footHint').textContent='方向键 / WASD 或滑动屏幕';
+}
+
+/* ---- 输入 ---- */
+document.addEventListener('keydown',function(e){
+  var k=e.key,dir=null;
+  if(k==='ArrowLeft'||k==='a'||k==='A') dir='left';
+  else if(k==='ArrowRight'||k==='d'||k==='D') dir='right';
+  else if(k==='ArrowUp'||k==='w'||k==='W') dir='up';
+  else if(k==='ArrowDown'||k==='s'||k==='S') dir='down';
+  if(dir){ e.preventDefault(); move(dir); }
+});
+
+var sx=0,sy=0,down=false;
+var stage=document.getElementById('stage');
+stage.addEventListener('pointerdown',function(e){ sx=e.clientX;sy=e.clientY;down=true; });
+stage.addEventListener('pointerup',function(e){
+  if(!down) return;
+  down=false;
+  var dx=e.clientX-sx,dy=e.clientY-sy;
+  if(Math.abs(dx)<20&&Math.abs(dy)<20) return;
+  if(Math.abs(dx)>Math.abs(dy)) move(dx>0?'right':'left');
+  else move(dy>0?'down':'up');
+});
+stage.addEventListener('pointercancel',function(){ down=false; });
+btnReset.addEventListener('click',restart);
+ovBtn.addEventListener('click',function(){ /* 由 showOverlay 覆盖 */ });
+
+/* 初始化 */
+syncHud();
+addRandomTile();addRandomTile();
+})();
+</script>
+</body>
+</html>
