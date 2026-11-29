@@ -2,9 +2,11 @@ import { fileURLToPath, URL } from 'node:url'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
-export default defineConfig({
+// 生产构建部署在 https://junmoer.github.io/cgd/ 子路径下，
+// 开发服务器仍在根路径，避免本地访问变成 /cgd/ 前缀。
+export default defineConfig(({ command }) => ({
   plugins: [vue()],
-  base: './',
+  base: command === 'build' ? '/cgd/' : '/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
@@ -28,4 +30,4 @@ export default defineConfig({
   build: {
     outDir: 'dist',
   },
-})
+}))
